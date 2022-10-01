@@ -32,4 +32,53 @@ Runs once when the mod gets loaded.
 Runs once when the mod gets unloaded, note that if you specified that your mod is unloadable, then you must override this method and add your unloading functions here, including unpatching harmony.
 
 ## Persistent data
-UKMods have access to reading and writing from a save file located at "UMM\persistent mod data.json", there are a lot of functions to handle this data.
+UKMods have access to reading and writing from a save file located at "UMM\persistent mod data.json", there are a lot of functions to handle this data. You can read/write data from your own mod, to another mod, or universally.
+
+### Setting Persistent Data
+
+`public void SetPersistentModData(string key, string value)`
+
+Sets persistent mod data to a save file provided a `key` and a string `value`.
+
+`public static void SetPersistentModData(string key, string value, string modName)`
+
+Sets persistent mod data to a specific mod to a save file, provided a `key`, string `value`, and `modName`.
+
+`public static void SetPersistentUniversalModData(string key, string value)`
+
+Sets persistent mod data shared across all mods to a save file, provided a `key` and string `value`. Note that this method is the same as calling `SetPersistentModData(key, value, "allPersistentModData")`
+
+## Retrieving data
+Data can be retrieved by string, int, float, or bool type. Note that if you retrieve data and it cannot be converted to said type, an exception will be thrown.
+
+`public string RetrieveStringPersistentModData(string key)`
+
+`public static string RetrieveStringPersistentModData(string key, string modName)`
+
+`public static string RetrieveStringPersistentUniversalModData(string key)`
+
+Gets persistent mod data from a save file as a string, provided a `key`.
+
+`public int RetrieveIntPersistentModData(string key)`
+
+`public static int RetrieveIntPersistentModData(string key, string modName)`
+
+`public static int RetrieveIntPersistentUniversalModData(string key)`
+
+Gets persistent mod data from a save file as an integer, provided a `key`.
+
+`public float RetrieveFloatPersistentModData(string key)`
+
+`public static float RetrieveFloatPersistentModData(string key, string modName)`
+
+`public static float RetrieveFloatPersistentUniversalModData(string key)`
+
+Gets persistent mod data from a save file as a float, provided a `key`.
+
+`public bool RetrieveBooleanPersistentModData(string key)`
+
+`public static bool RetrieveBooleanPersistentModData(string key, string modName)`
+
+`public static bool RetrieveBooleanPersistentUniversalModData(string key)`
+
+Gets persistent mod data from a save file as a boolean, provided a `key`.
