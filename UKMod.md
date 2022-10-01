@@ -53,27 +53,36 @@ Data can be retrieved by string, int, float, or bool type. Note that if you retr
 
 `public string RetrieveStringPersistentModData(string key)`
 
+Gets persistent mod data from a save file as a string, provided a `key`.
+
 `public static string RetrieveStringPersistentModData(string key, string modName)`
+
+Gets persistent mod data from a save file as a string, provided a `key` and a `modName`.
 
 `public static string RetrieveStringPersistentUniversalModData(string key)`
 
-Gets persistent mod data from a save file as a string, provided a `key`.
+Gets universal persistent mod data from a save file as a string, provided a `key`.
 
 `public int RetrieveIntPersistentModData(string key)`
 
+Gets persistent mod data from a save file as an integer, provided a `key`.
+
 `public static int RetrieveIntPersistentModData(string key, string modName)`
+
+Gets persistent mod data from a save file as an integer, provided a `key` and a `modName`.
 
 `public static int RetrieveIntPersistentUniversalModData(string key)`
 
-Gets persistent mod data from a save file as an integer, provided a `key`.
+Gets universal persistent mod data from a save file as an integer, provided a `key`.
 
 `public float RetrieveFloatPersistentModData(string key)`
 
 `public static float RetrieveFloatPersistentModData(string key, string modName)`
 
+Gets persistent mod data from a save file as a float, provided a `key`.
 `public static float RetrieveFloatPersistentUniversalModData(string key)`
 
-Gets persistent mod data from a save file as a float, provided a `key`.
+Gets universal persistent mod data from a save file as a float, provided a `key`.
 
 `public bool RetrieveBooleanPersistentModData(string key)`
 
