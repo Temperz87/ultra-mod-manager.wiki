@@ -80,14 +80,19 @@ Gets universal persistent mod data from a save file as an integer, provided a `k
 `public static float RetrieveFloatPersistentModData(string key, string modName)`
 
 Gets persistent mod data from a save file as a float, provided a `key`.
+
 `public static float RetrieveFloatPersistentUniversalModData(string key)`
 
 Gets universal persistent mod data from a save file as a float, provided a `key`.
 
 `public bool RetrieveBooleanPersistentModData(string key)`
 
+Gets persistent mod data from a save file as a boolean, provided a `key`.
+
 `public static bool RetrieveBooleanPersistentModData(string key, string modName)`
+
+Gets persistent mod data from a save file as a boolean, provided a `key` and a modName.
 
 `public static bool RetrieveBooleanPersistentUniversalModData(string key)`
 
-Gets persistent mod data from a save file as a boolean, provided a `key`.
+Gets universal persistent mod data from a save file as a boolean, provided a `key`.
