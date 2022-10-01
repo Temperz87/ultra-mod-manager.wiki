@@ -48,7 +48,7 @@ Sets persistent mod data to a specific mod to a save file, provided a `key`, str
 
 Sets persistent mod data shared across all mods to a save file, provided a `key` and string `value`. Note that this method is the same as calling `SetPersistentModData(key, value, "allPersistentModData")`
 
-## Retrieving data
+### Retrieving data
 Data can be retrieved by string, int, float, or bool type. Note that if you retrieve data and it cannot be converted to said type, an exception will be thrown.
 
 `public string RetrieveStringPersistentModData(string key)`
