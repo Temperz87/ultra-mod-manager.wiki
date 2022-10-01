@@ -35,8 +35,8 @@ Restarts ULTRAKILL using Steam.
 
 `public static ModInformation[] AllModInfoClone`
 
-Returns a list of all `ModInformation` of all found mods, even if they aren't loaded.
+Returns a list of all `ModInformation` of found mods, even if they aren't loaded.
 
 `public static ModInformation[] AllLoadedModInfoClone`
 
-Returns a list of all `ModInformation` of all loaded mods.
+Returns a list of all `ModInformation` of loaded mods.
