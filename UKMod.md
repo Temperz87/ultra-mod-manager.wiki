@@ -79,7 +79,7 @@ Gets universal persistent mod data from a save file as an integer, provided a `k
 
 `public static float RetrieveFloatPersistentModData(string key, string modName)`
 
-Gets persistent mod data from a save file as a float, provided a `key`.
+Gets persistent mod data from a save file as a float, provided a `key` and a `modName`.
 
 `public static float RetrieveFloatPersistentUniversalModData(string key)`
 
@@ -91,8 +91,24 @@ Gets persistent mod data from a save file as a boolean, provided a `key`.
 
 `public static bool RetrieveBooleanPersistentModData(string key, string modName)`
 
-Gets persistent mod data from a save file as a boolean, provided a `key` and a modName.
+Gets persistent mod data from a save file as a boolean, provided a `key` and a `modName`.
 
 `public static bool RetrieveBooleanPersistentUniversalModData(string key)`
 
 Gets universal persistent mod data from a save file as a boolean, provided a `key`.
+
+### Ensuring data exists
+UMM also provides 3 methods to ensure that data exists, however it does not ensure their type.
+
+`public bool PersistentModDataExists(string key)`
+
+Ensures that persistent data exists provided a `key`.
+
+`public static bool PersistentModDataExists(string key, string modName)`
+
+Ensures that persistent data exists provided a `key` and a modName.
+
+`public static bool UniversalModDataExists(string key)`
+
+Ensures that persistent data exists provided a `key`.
+
