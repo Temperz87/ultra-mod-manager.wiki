@@ -1,0 +1,3 @@
+UltraModManager (UMM) is a mod manager for ULTRAKILL that is designed to make managing mods easier, as well as aid developers in making their mods. UMM has many useful functions from both the user and the developer perspective, from allowing users to decide what mods are loaded, to giving developers an easy way to support unloading and disabling Cybergrind score submissions.
+
+While installation and use of UMM is fairly intuitive, UKAPI can be fairly convoluted, through it boasting many esoteric functions. This wiki seeks to provide documentation as to how to create mods, and what methods are available to developers.
