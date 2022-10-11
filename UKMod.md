@@ -2,22 +2,23 @@
 
 # UKPlugin
 ![devenv_d8ZeNEZ2qu](https://user-images.githubusercontent.com/58375877/193418614-fdb28565-3a6e-4495-927c-fed14ea0f852.png)
-`UKPlugin` defines metadata for UMM to use when loading your mod, and features 5 arguments when constructing it.
+`UKPlugin` defines metadata for UMM to use when loading your mod, and features 5 arguments when constructing it, as well as 5 fields to set:
  
 `public string name` 
 
-defines the `modName` to UMM, which is what you see in the Mods menu. 
+defines the `modName` of a UKMod, which is what you see in the Mods menu. 
 
 `public string version` 
 
 Defines the version of the mod 
+
 `public string description` 
 
 The description, note that these two arguments will also be accessible via a file once cyrgrind.xyz integration is added, and will be made obsolete. 
 
 `public bool allowCyberGrindSubmission`  
 
-Tells UMM whether or not to allow Cybergrind score submissions while your mod is loaded, and the modloader will automatically account for this when the mod is unloaded
+Tells UMM whether or not to allow Cybergrind score submissions while your mod is loaded, and UMM will automatically account for this if the mod is unloaded
 
 `public bool unloadingSupported` 
 
