@@ -1,4 +1,4 @@
-`UKMod` is a class that UMM will look for when injecting mods, all UKMods must have a `UKPlugin` attribute on them, so let's dive into that right now.
+`UKMod` is a class that UMM will look for when injecting mods, all UKMods must have a `UKPlugin` attribute on them, so let's start off with that:
 
 # UKPlugin
 ![devenv_d8ZeNEZ2qu](https://user-images.githubusercontent.com/58375877/193418614-fdb28565-3a6e-4495-927c-fed14ea0f852.png)
