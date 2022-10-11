@@ -2,7 +2,8 @@
 
 # UKPlugin
 ![devenv_d8ZeNEZ2qu](https://user-images.githubusercontent.com/58375877/193418614-fdb28565-3a6e-4495-927c-fed14ea0f852.png)
-`UKPlugin` defines metadata for UMM to use when loading your mod, and features 5 arguments when constructing it. 
+`UKPlugin` defines metadata for UMM to use when loading your mod, and features 5 arguments when constructing it.
+ 
 `string name` 
 
 defines the `modName` to UMM, which is what you see in the Mods menu. 
