@@ -2,7 +2,23 @@
 
 # UKPlugin
 ![devenv_d8ZeNEZ2qu](https://user-images.githubusercontent.com/58375877/193418614-fdb28565-3a6e-4495-927c-fed14ea0f852.png)
-`UKPlugin` defines metadata for UMM to use when loading your mod, and features 5 arguments when constructing it. `string name` defines the `modName` to UMM, which is what you see in the Mods menu. `string version` defines the version of the mod, and `string description` is the description, note that these two arguments will also be accessible via a file once cyrgrind.xyz integration is added, and will be made obsolete. `bool allowCyberGrindSubmission` will tlel UMM whether or not to allow Cybergrind score submissions while your mod is loaded, and the modloader will automatically account for this when the mod is unloaded. `bool supportsUnloading` will tell UMM whether or not your mod can be unloaded, note that you have to override `virtual void UKMod.OnModUnload` in order for this functionality to actually work. 
+`UKPlugin` defines metadata for UMM to use when loading your mod, and features 5 arguments when constructing it. 
+`string name` 
+
+defines the `modName` to UMM, which is what you see in the Mods menu. 
+
+`string version` 
+
+Defines the version of the mod 
+`string description` 
+
+The description, note that these two arguments will also be accessible via a file once cyrgrind.xyz integration is added, and will be made obsolete. 
+
+`bool allowCyberGrindSubmission`  
+
+Tells UMM whether or not to allow Cybergrind score submissions while your mod is loaded, and the modloader will automatically account for this when the mod is unloaded
+
+`bool supportsUnloading` will tell UMM whether or not your mod can be unloaded, note that you have to override `virtual void UKMod.OnModUnload` in order for this functionality to actually work. 
 
 # UKMod
 A class that inherits from `UKMod` will be detected by UMM as being a mod, and will be injected into the game. If a `UKMod` doesn't inherit form `UKPlugin`, then the mod will not be loaded. `UKMod` also inherits form `MonoBehaviour`, which gives you access to all Unity functions (such as `Update`, `Awake`, and `Start`.
