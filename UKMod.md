@@ -18,10 +18,12 @@ The description, note that these two arguments will also be accessible via a fil
 
 Tells UMM whether or not to allow Cybergrind score submissions while your mod is loaded, and the modloader will automatically account for this when the mod is unloaded
 
-`bool supportsUnloading` will tell UMM whether or not your mod can be unloaded, note that you have to override `virtual void UKMod.OnModUnload` in order for this functionality to actually work. 
+`bool supportsUnloading` 
+
+Tells UMM whether or not your mod can be unloaded, note that you have to override `virtual void UKMod.OnModUnload` in order for this functionality to actually work. 
 
 # UKMod
-A class that inherits from `UKMod` will be detected by UMM as being a mod, and will be injected into the game. If a `UKMod` doesn't inherit form `UKPlugin`, then the mod will not be loaded. `UKMod` also inherits form `MonoBehaviour`, which gives you access to all Unity functions (such as `Update`, `Awake`, and `Start`.
+A class that inherits from `UKMod` will be detected by UMM as being a mod, and will be injected into the game. If a `UKMod` doesn't inherit form `UKPlugin`, then the mod will not be loaded. `UKMod` also inherits form `MonoBehaviour`, which gives you access to all Unity functions (such as `Update`, `Awake`, and `Start`).
 
 ## Fields
 
