@@ -66,6 +66,14 @@ Gets whether or not the keybind is pressed and the player is in a playable scene
 
 Gets whether or not the keybind was pressed in this frame and the player is in a playable scene.
 
+`public BindingChangedEvent OnBindingChanged = new BindingChangedEvent();`
+
+Fires when the bindings keycode changes, supplies a KeyCode.
+
+`public void ChangeKeyBind(KeyCode bind)`
+
+Changes the keybind's key given a KeyCode.
+
 # Miscellaneous
 `public static void Restart()`
 
