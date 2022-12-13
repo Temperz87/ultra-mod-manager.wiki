@@ -28,15 +28,53 @@ Removes a Cybergrind disable `reason` if found, Cybergrind score submissions wil
 
 Checks if Cybergrind score submissions are enabled (if there are 0 reasons to disable Cybergrind score submissions).
 
+# Keybinds
+UMM allows for mod creators to make custom keybinds using the `UKKeyBind` class. Keybinds are stored by name only, so if multiple mods use have a keybind with the same name, they'll all be tied to the same bind.
+
+`public static UKKeyBind GetKeyBind(string key, KeyCode fallback = KeyCode.None)`
+
+Gets a `UKKeyBind` given its name, if the keybind doesn't exist it will be created.
+
+`public static bool EnsureKeyBindExists(string key)`
+
+Ensures that UKKeyBind exists given a key, if it doesn't exist it won't be created.
+
+## UKKeyBind
+This is the class that is associated with keybinds in UMM. note that it inherits from `InputActionState`, meaning it has fields like `isPressed`.
+
+`public KeyCode keyBind`
+
+Gets the KeyCode associated with the keybind.
+
+`public string bindName`
+
+Gets the name associated with the bind.
+
+`public UnityEvent onPress = new UnityEvent()`
+
+A UnityEvent that fires when the button is pressed. 
+
+`public UnityEvent onPerformInScene = new UnityEvent()`
+
+A UnityEvent that fires when the button is pressed and the player is in a playable scene. 
+
+`public bool IsPressedInScene`
+
+Gets whether or not the keybind is pressed and the player is in a playable scene.
+
+`public bool WasPerformedThisFrameInScene`
+
+Gets whether or not the keybind was pressed in this frame and the player is in a playable scene.
+
 # Miscellaneous
 `public static void Restart()`
 
 Restarts ULTRAKILL using Steam.
 
-`public static ModInformation[] AllModInfoClone`
+`public static Dictionary<string, ModInformation> AllModInfoClone`
 
-Returns a list of all `ModInformation` of found mods, even if they aren't loaded.
+Returns a dictionary of all `ModInformation` of found mods, with the mods `GUID` as the key and `ModInformation` as the value, even if they aren't loaded.
 
-`public static ModInformation[] AllLoadedModInfoClone`
+`public static Dictionary<string, ModInformation> AllLoadedModInfoClone`
 
-Returns a list of all `ModInformation` of loaded mods.
+Returns a list of all `ModInformation` of loaded mods, with the mods `GUID` as the key and `ModInformation` as the value.
