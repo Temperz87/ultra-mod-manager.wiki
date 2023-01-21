@@ -1,12 +1,16 @@
-`UKMod` is a class that UMM will look for when injecting mods, all UKMods must have a `UKPlugin` attribute on them, so let's start off with that:
+`UKMod` is a class that UMM will look for when injecting mods, all UKMods must have a `UKPlugin` attribute on them, however you can also specify an `UKDependency` via an attribute. while `UKDependency`'s are optional, and only work for other `UKMod`'s, `UKPlugin`'s are necessary, so let's start off there:
 
 # UKPlugin
-![devenv_d8ZeNEZ2qu](https://user-images.githubusercontent.com/58375877/193418614-fdb28565-3a6e-4495-927c-fed14ea0f852.png)
-`UKPlugin` defines metadata for UMM to use when loading your mod, and features 5 arguments when constructing it, as well as 5 fields to set:
+![UKPlugin-docs](https://user-images.githubusercontent.com/58375877/213887819-444438d1-528e-44b1-94fc-78da496db608.png)
+`UKPlugin` defines metadata for UMM to use when loading your mod, and features 6 arguments when constructing it, as well as 6 fields to set:
  
+`public string GUID`
+
+Defines the `GUID` of your mod, which is what's suppied if another mod depends on yours. Ideally, this would be the same as your Harmony's GUID name, however it doesn't matter as long as it's unique.
+
 `public string name` 
 
-defines the `modName` of a UKMod, which is what you see in the Mods menu. 
+Defines the `modName` of a UKMod, which is what you see in the Mods menu. 
 
 `public string version` 
 
@@ -23,6 +27,18 @@ Tells UMM whether or not to allow Cybergrind score submissions while your mod is
 `public bool unloadingSupported` 
 
 Set by `bool supportsUnloading` in the constructor, and tells UMM whether or not your mod can be unloaded, note that you have to override `virtual void UKMod.OnModUnload` in order for this functionality to actually work. 
+
+# UKDependency
+![UKDependency-docs](https://user-images.githubusercontent.com/58375877/213887919-6bc47c12-a637-45cd-9ca7-2f01ed4e4a79.png)
+If an `UKMod` is dependent on another `UKMod`, and subsequent must be loaded after it, the attribute `UKDependency` can be used to tell UMM this. `UKDependency` has two fields and required parameters to construct it.
+
+`string GUID`
+
+Specifies the GUID of the `UKMod` that's the dependency.
+
+`string MinimumVersion`
+
+Specifies the minimum required version of the UKMod that's the dependency. If the dependency is found but doesn't meet the minimum required version, the mod with the dependency will not be loaded.
 
 # UKMod
 A class that inherits from `UKMod` will be detected by UMM as being a mod, and will be injected into the game. If a `UKMod` doesn't inherit form `UKPlugin`, then the mod will not be loaded. `UKMod` also inherits form `MonoBehaviour`, which gives you access to all Unity functions (such as `Update`, `Awake`, and `Start`).
