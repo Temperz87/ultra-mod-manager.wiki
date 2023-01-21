@@ -74,6 +74,36 @@ Fires when the bindings keycode changes, supplies a KeyCode.
 
 Changes the keybind's key given a KeyCode.
 
+# Level context helper
+UMM offers ways for mod authors to tell what type of scene they're in, and fire functions when a certain scene is entered.
+`public enum UKLevelType { Intro, MainMenu, Level, Endless, Sandbox, Custom, Intermission, Unknown }`
+
+The enum that represents a level type.
+
+`public static UKLevelType CurrentLevelType = UKLevelType.Intro`
+
+The current `UKLevelType` that is loaded.
+
+`public static OnLevelChangedHandler OnLevelChanged`
+
+A delegate that is invoked whenever the level changes.
+
+`public static OnLevelChangedHandler OnLevelTypeChanged`
+
+A delegate that is invoked only when the level type has changed.
+
+`public delegate void OnLevelChangedHandler(UKLevelType uKLevelType)`
+
+A delegate that is invoked only when the level type has changed, and supplies a `UKLevelType` as a parameter.
+
+`public static bool InLevel()`
+
+A bool that returns true when the player is in a playable scene (e.g. 4-2, but not intermissions).
+
+`public static UKLevelType GetUKLevelType(string sceneName)`
+
+Gets the enumerated level type from the name of a scene, provided a `sceneName`.
+
 # Miscellaneous
 `public static void Restart()`
 
